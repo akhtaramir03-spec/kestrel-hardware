@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Hardware",
+  "description": "Precision electronics storefront featuring flagship smartphones, pro tablets, workstations, and studio audio hardware.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
